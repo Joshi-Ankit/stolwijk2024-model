@@ -1,0 +1,17 @@
+case,file,workbook_case,psikuta_exp,protocol,source,scored_on,n_records
+1,case01_haslam1988_30C_intermittent_exercise.csv,7,19,"130 min (50/50/30) at 30 C, 30% RH, 0.1 m/s; 2.21 -> 3.59 -> 0.98 met","Haslam & Parsons 1988, via Psikuta et al. 2012 Fig 14","T_core, T_skin",124
+2,case02_stolwijk_hardy1966_28-33-28C.csv,10,,"240 min, 27.8 / 33.3 / 28 C, 0.8 met, nude",Stolwijk & Hardy 1966a,"T_core, T_skin",195
+3,case03_stolwijk_hardy1966_28-37-28C.csv,11,,"240 min, 28.5 / 37.5 / 28.5 C, 0.8 met, nude",Stolwijk & Hardy 1966a,"T_core, T_skin",195
+4,case04_smallcombe2022_21-40C_ramp.csv,14,,"400 min, 21 -> 39.6 C, RH 39.6 -> 69.4%, 1.0 -> 2.95 met, clothed",Smallcombe et al. 2022,"T_core, T_skin",76
+5,case05_psikuta2012_28-45C_exercise.csv,1,26,"180 min, 28 -> 45 C, RH 53 -> 21%, 0.1 m/s, 1.12 -> 2.37 met",Psikuta et al. 2012 Fig 11,"T_core, T_skin",880
+6,case06_stolwijk_hardy1966_28-42-28C.csv,12,,"240 min, 28 / 42.5 / 28.1 C, 0.8 met, nude",Stolwijk & Hardy 1966a,"T_core, T_skin",193
+7,case07_stolwijk_hardy1966_28-48-28C.csv,13,,"240 min, 28.1 / 47.8 / 28.3 C, 0.8 met, nude  <-- the V0a/V0b protocol",Stolwijk & Hardy 1966a,"T_core, T_skin",195
+8,case08_song2019_43C_clothed.csv,15,,"90 min, 43 C, 57% RH, 0.15 m/s, 1.6 met, R_cl 0.0775",Song et al. 2019,"T_core, T_skin",360
+9,case09_psikuta2012_28-36C_radiant_exercise.csv,2,37,"160 min, T_air 28 -> 36 C, MRT 28 -> 57 C, 0.5 m/s, 1.8 -> 3.9 met",Psikuta et al. 2012 Fig 12,"T_core, T_skin",731
+10,case10_jack2009_28C_heavy_exercise_trained.csv,8,42,"40 min, 28 C, 50% RH, 3.28 m/s, 12.1 met (trained)","Jack 2009, via Psikuta et al. 2012 Fig 16a",T_core only,82
+11,case11_jack2009_28C_heavy_exercise_untrained.csv,9,43,"40 min, 28 C, 50% RH, 3.28 m/s, 9.2 met (untrained)","Jack 2009, via Psikuta et al. 2012 Fig 16b",T_core only,82
+12,case12_psikuta2012_49C_rest_then_exercise.csv,3,20,"45 + 45 min at 49.5 C, 32% RH, 0.1 m/s, 1.0 -> 4.42 met",Psikuta et al. 2012 Fig 13a,T_core only,89
+13,case13_moran1998_40C_exercise.csv,6,24,"120 min, 40 C, 40% RH, 0.2 m/s, 3.35 met","Moran et al. 1998, via Psikuta et al. 2012 Fig 13d",T_core only,50
+14,case14_gonzalez1997_35C_Rcl0.127.csv,5,23,"100 min, 35 C, 50% RH, 1 m/s, 4.02 met, R_cl 0.1271 m2.K/W","Gonzalez et al. 1997, via Psikuta et al. 2012",T_core only,53
+15,case15_gonzalez1997_35C_Rcl0.262.csv,4,22,"100 min (record ends ~70 min), 35 C, 50% RH, 1 m/s, 3.75 met, R_cl 0.26195 m2.K/W","Gonzalez et al. 1997, via Psikuta et al. 2012",T_core only,74
+0,EXTRA_exp44_local_skin.csv,0,44,"local skin temperature, chest and thigh; not used in Joshi et al. 2025",Psikuta et al. 2012 Fig 15,not scored,174

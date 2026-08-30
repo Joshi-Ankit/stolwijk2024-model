@@ -1,0 +1,17 @@
+Case,Source,N_subjects,Scored_on,Excluded,Core_RMSD_C,Core_bias_C,Core_n_points,Core_passes_0.5C,Skin_RMSD_C,Skin_bias_C,Skin_n_points,Skin_passes_1.6C
+1,Haslam-Parsons1988,11,"T_core, T_skin",,0.11,0.022,13,Yes,0.253,0.046,13,Yes
+2,Stolwijk-Hardy1966 28-33-28C,3,"T_core, T_skin",Yes,0.286,0.258,48,—,0.485,0.373,48,—
+3,Stolwijk-Hardy1966 28-37-28C,3,"T_core, T_skin",Yes,0.249,0.213,49,—,0.408,0.065,48,—
+4,Smallcombe2022 primary-workbook,n/s,"T_core, T_skin",,0.239,0.022,38,Yes,0.843,0.125,38,Yes
+5,Psikuta2012-Fig11_Table4-exp26,6,"T_core, T_skin",,0.188,-0.101,81,Yes,0.432,0.082,87,Yes
+6,Stolwijk-Hardy1966 28-42-28C,3,"T_core, T_skin",Yes,0.264,0.22,48,—,0.489,0.153,49,—
+7,Stolwijk-Hardy1966 28-48-28C,3,"T_core, T_skin",Yes,0.224,-0.035,48,—,0.365,0.134,48,—
+8,Song2019 primary-paper,10,"T_core, T_skin",,0.15,0.078,180,Yes,0.264,-0.088,180,Yes
+9,Psikuta2012-Fig12_Table4-exp37,5,"T_core, T_skin",,0.304,0.164,71,Yes,0.3,-0.194,70,Yes
+10,Jack2009 trained 28C heavy exercise,7,T_core,Yes,0.892,-0.551,80,—,—,—,—,—
+11,Jack2009,7,T_core,,0.224,0.075,41,Yes,—,—,—,—
+12,Kobayashi-Horvath1980,5,T_core,,0.796,0.767,18,No,—,—,—,—
+13,Moran1998,100,T_core,,0.163,0.044,9,Yes,—,—,—,—
+14,Gonzalez1997,10,T_core,,0.362,0.168,8,Yes,—,—,—,—
+15,Gonzalez1997,10,T_core,,0.413,0.391,6,Yes,—,—,—,—
+,Mean (scored),,,,0.295,0.163,,9/10,0.418,-0.006,,5/5

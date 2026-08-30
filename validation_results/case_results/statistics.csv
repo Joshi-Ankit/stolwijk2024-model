@@ -1,0 +1,27 @@
+case,source,variable,measured_series,n_subjects,n_points,n_excluded,rmse_C,bias_C,sd_min_C,sd_max_C,within_1sd,threshold_C,passes_threshold,passes_psikuta_criterion,figure
+1,Haslam-Parsons1988_Psikuta2012-Fig14_Table4-exp19,T_core,T_core,11,13,0,0.1099,0.0219,0.32,0.32,13,0.5,1,1,Haslam-Parsons1988_Psikuta2012-Fig14_Table4-exp19-core-temperature.png
+1,Haslam-Parsons1988_Psikuta2012-Fig14_Table4-exp19,T_skin_mean,T_skin_mean,11,13,0,0.2533,0.0461,1.41,1.41,13,1.6,1,1,Haslam-Parsons1988_Psikuta2012-Fig14_Table4-exp19-mean-skin-temperature.png
+2,Stolwijk-Hardy1966_28-33-28C,T_core,T_rectal,3,48,0,0.2861,0.2578,,,,0.5,1,,Stolwijk-Hardy1966_28-33-28C-core-temperature.png
+2,Stolwijk-Hardy1966_28-33-28C,T_skin_mean,T_skin_mean,3,48,0,0.4852,0.373,,,,1.6,1,,Stolwijk-Hardy1966_28-33-28C-mean-skin-temperature.png
+3,Stolwijk-Hardy1966_28-37-28C,T_core,T_rectal,3,49,0,0.249,0.2133,,,,0.5,1,,Stolwijk-Hardy1966_28-37-28C-core-temperature.png
+3,Stolwijk-Hardy1966_28-37-28C,T_skin_mean,T_skin_mean,3,48,0,0.4077,0.0646,,,,1.6,1,,Stolwijk-Hardy1966_28-37-28C-mean-skin-temperature.png
+4,Smallcombe2022_primary-workbook,T_core,T_rectal,not stated,38,0,0.2392,0.0215,0.1098,0.461,25,0.5,1,1,Smallcombe2022_primary-workbook-core-temperature.png
+4,Smallcombe2022_primary-workbook,T_skin_mean,T_skin_mean,not stated,38,0,0.8429,0.1246,0.0314,0.4006,5,1.6,1,0,Smallcombe2022_primary-workbook-mean-skin-temperature.png
+5,Psikuta2012-Fig11_Table4-exp26,T_core,T_core,6,81,0,0.1878,-0.1007,0.326,0.55,80,0.5,1,1,Psikuta2012-Fig11_Table4-exp26-core-temperature.png
+5,Psikuta2012-Fig11_Table4-exp26,T_skin_mean,T_skin_mean,6,87,0,0.4319,0.0822,0.406,0.77,71,1.6,1,1,Psikuta2012-Fig11_Table4-exp26-mean-skin-temperature.png
+5,Psikuta2012-Fig11_Table4-exp26,sweat_rate,sweat_rate,6,119,0,2.5374,-2.1886,0.79,2.992,35,,,0,Psikuta2012-Fig11_Table4-exp26-sweat-rate.png
+6,Stolwijk-Hardy1966_28-42-28C,T_core,T_rectal,3,48,0,0.2638,0.2204,,,,0.5,1,,Stolwijk-Hardy1966_28-42-28C-core-temperature.png
+6,Stolwijk-Hardy1966_28-42-28C,T_skin_mean,T_skin_mean,3,49,0,0.4887,0.1529,,,,1.6,1,,Stolwijk-Hardy1966_28-42-28C-mean-skin-temperature.png
+7,Stolwijk-Hardy1966_28-48-28C,T_core,T_rectal,3,48,0,0.2237,-0.0347,,,,0.5,1,,Stolwijk-Hardy1966_28-48-28C-core-temperature.png
+7,Stolwijk-Hardy1966_28-48-28C,T_skin_mean,T_skin_mean,3,48,0,0.3648,0.1343,,,,1.6,1,,Stolwijk-Hardy1966_28-48-28C-mean-skin-temperature.png
+8,Song2019_primary-paper,T_core,T_core,10,180,0,0.1495,0.0777,0.1059,0.1807,93,0.5,1,0,Song2019_primary-paper-core-temperature.png
+8,Song2019_primary-paper,T_skin_mean,T_skin_mean,10,180,0,0.2636,-0.0885,0.0912,1.1122,111,1.6,1,0,Song2019_primary-paper-mean-skin-temperature.png
+9,Psikuta2012-Fig12_Table4-exp37,T_core,T_core,5,71,0,0.3038,0.1644,0.4,0.4,54,0.5,1,1,Psikuta2012-Fig12_Table4-exp37-core-temperature.png
+9,Psikuta2012-Fig12_Table4-exp37,T_skin_mean,T_skin_mean,5,70,0,0.3002,-0.1942,0.71,0.71,70,1.6,1,1,Psikuta2012-Fig12_Table4-exp37-mean-skin-temperature.png
+9,Psikuta2012-Fig12_Table4-exp37,sweat_rate,sweat_rate,5,81,0,1.3575,0.0544,1.22,1.22,64,,,0,Psikuta2012-Fig12_Table4-exp37-sweat-rate.png
+10,Jack2009_trained_28C_heavy_exercise,T_core,T_core,7,80,0,0.8922,-0.5506,,,,0.5,0,,Jack2009_trained_28C_heavy_exercise-core-temperature.png
+11,Jack2009_Psikuta2012-Fig16b_Table4-exp43,T_core,T_core,7,41,0,0.224,0.0746,0.076,0.48,24,0.5,1,1,Jack2009_Psikuta2012-Fig16b_Table4-exp43-core-temperature.png
+12,Kobayashi-Horvath1980_Psikuta2012-Fig13a_Table4-exp20,T_core,T_core,5,18,0,0.7961,0.7672,,,,0.5,0,,Kobayashi-Horvath1980_Psikuta2012-Fig13a_Table4-exp20-core-temperature.png
+13,Moran1998_Psikuta2012-Fig13b_Table4-exp24,T_core,T_core,100,9,1,0.1629,0.0437,,,,0.5,1,,Moran1998_Psikuta2012-Fig13b_Table4-exp24-core-temperature.png
+14,Gonzalez1997_Psikuta2012-Fig13d_Table4-exp23,T_core,T_core,10,8,0,0.3615,0.168,0.25,0.25,3,0.5,1,0,Gonzalez1997_Psikuta2012-Fig13d_Table4-exp23-core-temperature.png
+15,Gonzalez1997_Psikuta2012-Fig13c_Table4-exp22,T_core,T_core,10,6,0,0.4134,0.3906,0.2,0.2,0,0.5,1,0,Gonzalez1997_Psikuta2012-Fig13c_Table4-exp22-core-temperature.png
