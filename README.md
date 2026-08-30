@@ -9,9 +9,10 @@ incorporates corrected controller equations and has been validated against
 
 If you use this model, please cite:
 
-> Joshi A, Thota S, Shankar V, Reifman J. An updated 25-node transient
-> computational model of an average human. *J Thermal Biology* 2025; **127**:
-> 104035. doi: [10.1016/j.jtherbio.2024.104035](https://doi.org/10.1016/j.jtherbio.2024.104035)
+> Joshi A, Twidwell B, Park M, Rykaczewski K. Comparative analysis of
+> thermoregulation models to assess heat strain in moderate to extreme heat.
+> *J Thermal Biology* 2025; **127**: 104035.
+> doi: [10.1016/j.jtherbio.2024.104035](https://doi.org/10.1016/j.jtherbio.2024.104035)
 
 ## Repository Structure
 
@@ -106,5 +107,4 @@ See LICENSE file (to be added).
 
 ## Contact
 
-Ankit Joshi — Biotechnology High Performance Computing Software Applications
-Institute (BHSAI), U.S. Army Medical Research and Development Command.
+Ankit Joshi — [joshi-ankit.github.io](https://joshi-ankit.github.io)

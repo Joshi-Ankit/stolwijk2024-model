@@ -2,9 +2,10 @@
 
 Post-processing scripts that reproduce all validation results and figures from:
 
-> Joshi A, Thota S, Shankar V, Reifman J. An updated 25-node transient
-> computational model of an average human. *J Thermal Biology* 2025; **127**:
-> 104035. doi: [10.1016/j.jtherbio.2024.104035](https://doi.org/10.1016/j.jtherbio.2024.104035)
+> Joshi A, Twidwell B, Park M, Rykaczewski K. Comparative analysis of
+> thermoregulation models to assess heat strain in moderate to extreme heat.
+> *J Thermal Biology* 2025; **127**: 104035.
+> doi: [10.1016/j.jtherbio.2024.104035](https://doi.org/10.1016/j.jtherbio.2024.104035)
 
 ## Files
 
